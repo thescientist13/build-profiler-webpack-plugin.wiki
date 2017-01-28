@@ -1,5 +1,3 @@
-# Developer Workflow
-
 ## Overview
 This guide details how to get started working on this package.
 
